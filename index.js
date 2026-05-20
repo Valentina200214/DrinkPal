@@ -10,6 +10,12 @@ app.get('/', (req, res) => {
     let hora = obtenerHoraActual()
     res.send(hora);
 });
+app.get('/prueba', (req, res) => {
+    let hora = {
+        mensaje : "Esto es una prueba"
+    }
+    res.send(hora);
+});
 
 app.listen(port, () => {
     console.log(`Servidor escuchando en el puerto ${port}`)
